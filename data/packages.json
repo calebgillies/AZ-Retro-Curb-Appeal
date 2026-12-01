@@ -1,0 +1,95 @@
+{
+  "currency": "USD",
+  "packages": [
+    {
+      "id": "classic",
+      "name": "Classic",
+      "price": 60,
+      "includes": [
+        "White reflective background",
+        "Bold black numbers",
+        "Weather seal coat"
+      ],
+      "designs": 0
+    },
+    {
+      "id": "elite",
+      "name": "Elite",
+      "price": 79,
+      "most_popular": true,
+      "includes": [
+        "Classic",
+        "ONE custom design or logo"
+      ],
+      "designs": 1
+    },
+    {
+      "id": "deluxe",
+      "name": "Deluxe",
+      "price": 99,
+      "includes": [
+        "Classic",
+        "TWO designs or logos"
+      ],
+      "designs": 2
+    },
+    {
+      "id": "platinum",
+      "name": "Platinum",
+      "price_range": [
+        149,
+        199
+      ],
+      "quote_only": true,
+      "includes": [
+        "Multiple designs",
+        "Non-standard fonts",
+        "Custom color backgrounds",
+        "Oversized curbs"
+      ]
+    }
+  ],
+  "standard_designs": [
+    "American Flag",
+    "Saguaro Cactus",
+    "Palm Tree",
+    "Dog Paw Print"
+  ],
+  "fees": {
+    "transportation_fee": {
+      "amount": 10,
+      "applies_to": "every standard booking, all cities including Maricopa"
+    }
+  },
+  "promo_codes": [
+    {
+      "code": "CURB10",
+      "discount": "$10 off curb painting",
+      "eligibility": "first-time customers only; returning customers blocked"
+    }
+  ],
+  "add_ons": {
+    "pricing": "quoted on request",
+    "services": [
+      "Trash bin cleaning",
+      "Pressure washing",
+      "Exterior window cleaning",
+      "Junk haul removal"
+    ]
+  },
+  "address_fonts": [
+    "DIN Next Stencil Heavy",
+    "Allerta Stencil",
+    "Black Ops One",
+    "Varsity Letter",
+    "DIN Next Stencil Light",
+    "Agincourt Com",
+    "BFC Retro Babe",
+    "Americana",
+    "Bodoni Poster",
+    "BFC Blue Sports Car",
+    "Transport",
+    "Billion Dreams"
+  ],
+  "promo_codes_note": "Other private codes exist but are intentionally kept out of this public repo."
+}
